@@ -11,7 +11,6 @@
     ./alacritty.nix
     ./bash.nix
     ./clipmenu.nix
-    ./emote.nix
     ./fonts.nix
     ./git.nix
     ./i3.nix

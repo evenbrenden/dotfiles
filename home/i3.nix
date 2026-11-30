@@ -12,6 +12,7 @@
     playerctl
     pulseaudio
     refresh-display
+    rofimoji
     set-dpi
     systemd
     tesseract

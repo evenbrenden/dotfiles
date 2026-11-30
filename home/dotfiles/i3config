@@ -184,6 +184,9 @@ bindsym $mod+k exec --no-startup-id toggle-keyboard-layout
 bindsym $mod+j exec --no-startup-id clipmenu -i -fn DejaVuSansMono-12 -sb "#007755"
 bindsym $mod+Shift+j exec --no-startup-id clipdel -d ".*"
 
+# Emoji picker
+bindsym $mod+i exec --no-startup-id rofimoji --action type copy --prompt "" --selector dmenu --selector-args="-fn DejaVuSansMono-12 -l 8 -sb #007755" --skin-tone neutral
+
 # Notification control
 bindsym $mod+n exec --no-startup-id dunstctl set-paused toggle && pkill -x -USR1 i3status
 bindsym $mod+Shift+n exec --no-startup-id dunstctl close
