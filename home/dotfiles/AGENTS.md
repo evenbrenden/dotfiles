@@ -1,5 +1,7 @@
 # Code comments
 
+Proper sentences should end with periods.
+
 Use periods instead of semicolons (new sentence).
 
 Avoid genitive form, just skip the "'s" (e.g. "Tom's diner" -> "Tom diner").
