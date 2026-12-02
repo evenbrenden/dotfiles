@@ -4,6 +4,7 @@
     "pr": "",
     "sessionUrl": false
   },
+  "effortLevel": "high",
   "enabledPlugins": {
     "nono@nolabs-ai": true
   },
