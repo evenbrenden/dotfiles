@@ -8,7 +8,6 @@
     "nono@nolabs-ai": true
   },
   "permissions": {
-    "ask": ["Bash(gh *)"],
     "defaultMode": "auto"
   },
   "skipAutoPermissionPrompt": true,
