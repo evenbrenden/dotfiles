@@ -1,7 +1,7 @@
 { config, pkgs, ... }:
 
 {
-  dbus.packages = [ pkgs.gcr_4 ]; # For keyring password prompter
+  dbus.packages = [ pkgs.gcr_3 ]; # For keyring password prompter
 
   home.packages = with pkgs; [
     agent
