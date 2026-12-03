@@ -7,7 +7,6 @@ username:
     initrd.luks.devices.root = {
       allowDiscards = true;
       device = "/dev/nvme0n1p1";
-      preLVM = true;
     };
     loader = {
       efi.canTouchEfiVariables = true;

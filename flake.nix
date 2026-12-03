@@ -2,27 +2,21 @@
   description = "evenbrenden/dotfiles";
 
   inputs = {
-    # Remove come Home Manager 26.11
-    herdr = {
-      url = "github:herdrdev/herdr/v0.9.5";
-      inputs.nixpkgs.follows = "nixpkgs-unstable";
-    };
     i3quo = {
       url = "git+https://codeberg.org/evenbrenden/i3quo";
       inputs.nixpkgs.follows = "nixpkgs-stable";
     };
-    home-manager.url = "github:nix-community/home-manager/release-26.05";
+    home-manager.url = "github:nix-community/home-manager/release-26.11";
     home-manager.inputs.nixpkgs.follows = "nixpkgs-stable";
     musnix.url = "github:musnix/musnix";
     musnix.inputs.nixpkgs.follows = "nixpkgs-stable";
-    nixpkgs-stable.url = "nixpkgs/nixos-26.05";
+    nixpkgs-stable.url = "nixpkgs/nixos-26.11";
     nixpkgs-unstable.url = "nixpkgs/nixpkgs-unstable";
     sops-nix.url = "github:Mic92/sops-nix";
   };
 
   outputs =
     {
-      herdr,
       i3quo,
       home-manager,
       musnix,
@@ -47,7 +41,6 @@
       nix-config = import ./nix.nix { inherit nixpkgs-stable; };
       nixpkgs-config = import ./nixpkgs/nixpkgs.nix {
         inherit
-          herdr
           i3quo
           nixpkgs-unstable
           system

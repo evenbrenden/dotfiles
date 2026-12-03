@@ -1,13 +1,13 @@
 { config, pkgs, ... }:
 
 {
-  dbus.packages = [ pkgs.gcr ]; # For keyring password prompter
+  dbus.packages = [ pkgs.gcr_4 ]; # For keyring password prompter
 
   home.packages = with pkgs; [
     agent
     unstable.claude-code
     gh
-    herdr
+    unstable.herdr
     huddly-cli
     libqalculate
     meld

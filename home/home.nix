@@ -130,16 +130,7 @@
     secrets.evenbrenden-priv.path = "${config.home.homeDirectory}/.ssh/evenbrenden-priv";
   };
 
-  systemd.user = {
-    startServices = true;
-    # https://github.com/nix-community/home-manager/issues/2064#issuecomment-887300055
-    targets.tray = {
-      Unit = {
-        Description = "Home Manager System Tray";
-        Requires = [ "graphical-session-pre.target" ];
-      };
-    };
-  };
+  systemd.user.startServices = true;
 
   xdg = {
     configFile = {
