@@ -105,7 +105,7 @@ in
         sha256 = "sha256-mklEKxQ5DlRzuvw4QvR20SRp/zGGOUadClk1keBqdy8=";
       };
       "sfz/ac-upright".source = fetchGit {
-        url = "git@github.com:evenbrenden/ac-upright.git";
+        url = "ssh://git@github.com/evenbrenden/ac-upright.git";
         rev = "907ee4f1dc66ee1375a7bcd7fd47f58ab2105f62";
       };
       "sfz/bolder-sounds".source = "${bolder-sounds}/share/sfz/bolder-sounds";
@@ -116,7 +116,7 @@ in
         sha256 = "sha256-KC/uqQhr47xyalGbTuFaw63vhNZssssWeuwl9leD8nc=";
       };
       "sfz/fretls-dry".source = fetchGit {
-        url = "git@github.com:evenbrenden/fretls-dry.git";
+        url = "ssh://git@github.com/evenbrenden/fretls-dry.git";
         rev = "cf80dd097a587668494877b20f409729f629c4f6";
       };
       "sfz/ivy-audio".source = "${ivy-audio}/share/sfz/ivy-audio";
@@ -134,7 +134,7 @@ in
         sha256 = "sha256-kedn/auowOdejv0CE97Xvc3t7tkaIqnYEk0KtNO+Md4=";
       };
       "sfz/wet-fretls".source = fetchGit {
-        url = "git@github.com:evenbrenden/wet-fretls.git";
+        url = "ssh://git@github.com/evenbrenden/wet-fretls.git";
         rev = "bd5cb6659e4f7a917c34d7695bf9156090a6ead1";
       };
       "sfz/yamaha-tx81z-lately-bass".source = pkgs.fetchzip {
