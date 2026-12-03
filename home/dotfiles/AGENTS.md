@@ -4,6 +4,7 @@
 - Use periods instead of semicolons (new sentence).
 - Avoid genitive form, just skip the "'s" (e.g. "Tom's diner" -> "Tom diner").
 - Use a single hyphen ("-") for em and en dash (instead of "--").
+- Use double quotes (") instead of backticks (`) for code-in-text.
 - Spell out abbreviations the first time they are mentioned.
 
 # Version control
