@@ -6,7 +6,7 @@ pkgs.stdenv.mkDerivation {
 
   src = pkgs.fetchurl {
     url = "https://huddlyreleaseserver.azurewebsites.net/download/ga/huddly-cli-linux-x64";
-    hash = "sha256-YAEMNbwJmnOFGLuQJu3fR5Bl30PgV0bx46diyKcvuiY=";
+    hash = "sha256-AYlzrvTtkjiakSl9pE/yDNxcBbt9QsNr07L/7rOj8eY=";
   };
 
   nativeBuildInputs = with pkgs; [
