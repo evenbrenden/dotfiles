@@ -1,19 +1,19 @@
 # Code comments
 
-- Proper sentences should end with periods.
-- Use periods instead of semicolons (new sentence).
-- Avoid genitive form, just skip the "'s" (e.g. "Tom's diner" -> "Tom diner").
-- Use a single hyphen ("-") for em and en dash (instead of "--").
-- Use double quotes (") instead of backticks (`) for code-in-text.
-- Spell out abbreviations the first time they are mentioned.
+- Sentences end with periods.
+- Periods are used instead of semicolons.
+- Genitive form is avoided (e.g. "Tom's diner" -> "Tom diner").
+- Single hyphen ("-") is used for em and en dash.
+- Double quotes (") are used instead of backticks (`) for code-in-text.
 
 # Version control
 
-- Never make merge commits. Rebase instead.
-- Do not rewrite history unless explicitly told.
+- Merge commits are never made. Commits are rebased instead.
+- History is never rewritten (unless explicitly told).
 
 # Reports
 
 - Write documents in Markdown as the source of truth.
-- Use Graphviz DOT for diagrams and render to SVG.
-- When publishing, use pandoc for HTML conversion.
+- Diagrams are Graphviz DOT rendered to SVG.
+- Text is black with no outlines or halos.
+- Pandoc is used for HTML conversion when publishing.
