@@ -13,7 +13,7 @@
 
 # Reports
 
-- Write documents in Markdown as the source of truth.
+- Documents are written in Markdown (source of truth).
 - Diagrams are Graphviz DOT rendered to SVG.
 - Text is black with no outlines or halos.
-- Pandoc is used for HTML conversion when publishing.
+- Pandoc is used for PDF conversion when publishing.
