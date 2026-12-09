@@ -1,3 +1,8 @@
+## Code
+
+- Spell out iterator variables, e.g. `thing` instead of `t`.
+- The same applies to iterator variables, e.g. `thing from things` instead of `i from things`.
+
 # Code comments
 
 - Sentences end with periods.
