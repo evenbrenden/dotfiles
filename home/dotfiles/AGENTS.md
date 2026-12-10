@@ -1,8 +1,12 @@
 ## Code
 
-Spell out iterator variables, e.g. `thing` instead of `t`. The same applies to iterator variables, e.g. `thing from things` instead of `i from things`.
+Strive for making illegal state unrepresentable. Type up invariants or catch them as early as possible at runtime.
 
-Favor newtype-pattern over primitives.
+Favor the newtype pattern (wrapper structures) over primitives when new data is needed.
+
+Spell out variable names, e.g. `thing` instead of `t`.
+
+Spell out iterator variables, e.g. `thing from things` instead of `i from things`.
 
 # Code comments
 
