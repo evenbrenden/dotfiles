@@ -28,10 +28,10 @@ History is never rewritten (unless explicitly told).
 
 # Reports
 
-Documents are written in Markdown (source of truth).
+Documents are written in Markdown (source of truth). The document starts with a single "# Title" (no YAML title). Sections start at "##".
 
-Diagrams are Graphviz DOT rendered to SVG. Text is black with no outlines or halos.
+Diagrams are Graphviz DOT rendered to SVG. Text is black with no outlines or halos. Diagrams are laid out top to bottom ("rankdir=TB") so they stay legible at A4 width. Colors are nice.
 
-Publish as HTML with `pandoc <file>.md -o <file>.html --standalone --embed-resources --shift-heading-level-by=-1 --toc --number-sections`.
+Publish as HTML with `pandoc <file>.md -o <file>.html --standalone --embed-resources --shift-heading-level-by=-1 --toc --number-sections -V maxwidth=60em`.
 
 Publish as PDF with `pandoc <file>.md -o <file>.pdf --pdf-engine=typst -V papersize=a4 --shift-heading-level-by=-1 --number-sections`.
