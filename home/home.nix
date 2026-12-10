@@ -36,6 +36,12 @@
     packages =
       with pkgs;
       let
+        agent = [
+          graphviz
+          librsvg
+          pandoc
+          typst
+        ];
         programming = [
           docker-compose
           ghc
@@ -88,6 +94,7 @@
         xclip
         xcolor
       ]
+      ++ agent
       ++ programming;
     stateVersion = "22.05";
     inherit username;

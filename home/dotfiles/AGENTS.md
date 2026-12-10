@@ -1,24 +1,33 @@
 ## Code
 
-- Spell out iterator variables, e.g. `thing` instead of `t`.
-- The same applies to iterator variables, e.g. `thing from things` instead of `i from things`.
+Spell out iterator variables, e.g. `thing` instead of `t`. The same applies to iterator variables, e.g. `thing from things` instead of `i from things`.
+
+Favor newtype-pattern over primitives.
 
 # Code comments
 
-- Sentences end with periods.
-- Periods are used instead of semicolons.
-- Genitive form is avoided (e.g. "Tom's diner" -> "Tom diner").
-- Single hyphen ("-") is used for em and en dash.
-- Double quotes (") are used instead of backticks (`) for code-in-text.
+Sentences end with periods.
+
+Periods are used instead of semicolons.
+
+Genitive form is avoided (e.g. "Tom's diner" -> "Tom diner").
+
+Single hyphen ("-") is used for em and en dash.
+
+Double quotes (") are used instead of backticks (`) for code-in-text.
 
 # Version control
 
-- Merge commits are never made. Commits are rebased instead.
-- History is never rewritten (unless explicitly told).
+Merge commits are never made. Commits are rebased instead.
+
+History is never rewritten (unless explicitly told).
 
 # Reports
 
-- Documents are written in Markdown (source of truth).
-- Diagrams are Graphviz DOT rendered to SVG.
-- Text is black with no outlines or halos.
-- Pandoc is used for PDF conversion when publishing.
+Documents are written in Markdown (source of truth).
+
+Diagrams are Graphviz DOT rendered to SVG. Text is black with no outlines or halos.
+
+Publish as HTML with `pandoc <file>.md -o <file>.html --standalone --embed-resources --shift-heading-level-by=-1 --toc --number-sections`.
+
+Publish as PDF with `pandoc <file>.md -o <file>.pdf --pdf-engine=typst -V papersize=a4 --shift-heading-level-by=-1 --number-sections`.
