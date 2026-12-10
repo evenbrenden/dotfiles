@@ -4,9 +4,9 @@ Strive for making illegal state unrepresentable. Type up invariants or catch the
 
 Favor the newtype pattern (wrapper structures) over primitives when new data is needed.
 
-Spell out variable names, e.g. `thing` instead of `t`.
+Use sum types and enums instead of booleans and other primitives with mutually exclusive values.
 
-Spell out iterator variables, e.g. `thing from things` instead of `i from things`.
+Spell out variable names, e.g. `thing` instead of `t` and `thing from things` instead of `i from things`.
 
 # Code comments
 
