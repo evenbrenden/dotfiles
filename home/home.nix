@@ -36,11 +36,15 @@
     packages =
       with pkgs;
       let
-        agent = [
+        agents = [
+          agent
           graphviz
           librsvg
           pandoc
+          spec
           typst
+          unstable.claude-code
+          unstable.nono
         ];
         programming = [
           docker-compose
@@ -94,7 +98,7 @@
         xclip
         xcolor
       ]
-      ++ agent
+      ++ agents
       ++ programming;
     stateVersion = "22.05";
     inherit username;

@@ -4,8 +4,6 @@
   dbus.packages = [ pkgs.gcr_3 ]; # For keyring password prompter
 
   home.packages = with pkgs; [
-    agent
-    unstable.claude-code
     gh
     unstable.herdr
     huddly-cli
@@ -13,12 +11,10 @@
     meld
     netron
     networkmanagerapplet
-    unstable.nono
     poppler-utils
     ripgrep
     roomeqwizard
     libsecret
-    spec
     usbutils
   ];
 
